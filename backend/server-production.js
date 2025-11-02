@@ -25,6 +25,7 @@ app.use(upload.any());
 
 // Статические файлы
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
+app.use('/images', express.static(path.join(__dirname, '../frontend/public/images')));
 app.use(express.static(path.join(__dirname, '../frontend/build')));
 
 // API Routes
